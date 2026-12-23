@@ -4,7 +4,7 @@
   <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=prithwis-2023"><img src="https://www.gitskins.com/api/section/hero?username=prithwis-2023&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F72024767%3Fu%3D3aa74469a5e07a28e4c42c00a6d161f3aef02303%26v%3D4" alt="prithwis-2023 hero visual" /></a>
 </p>
 
-**Prithwis Das** · Frontend or full-stack engineer
+**Prithwis Das** · Researcher on TinyML
 
 ## Currently learning
 
